@@ -168,7 +168,7 @@ var languages = map[string][2]string{
 	"go": {"Go", "go"}, "rs": {"Rust", "rust"}, "kt": {"Kotlin", "kotlin"}, "kts": {"Kotlin", "kotlin"},
 	"java": {"Java", "java"}, "scala": {"Scala", "scala"}, "swift": {"Swift", "swift"}, "cs": {"C#", "csharp"},
 	"c": {"C", "c"}, "h": {"C", "c"}, "cc": {"C++", "cpp"}, "cpp": {"C++", "cpp"}, "cxx": {"C++", "cpp"},
-	"hpp": {"C++", "cpp"}, "hh": {"C++", "cpp"}, "m": {"Objective-C", "objectivec"}, "zig": {"Zig", "zig"},
+	"hpp": {"C++", "cpp"}, "hh": {"C++", "cpp"}, "m": {"Objective-C", "objectivec"}, "zig": {"Zig", "zig"}, "rig": {"Rig", "rig"},
 	"py": {"Python", "python"}, "pyi": {"Python", "python"}, "rb": {"Ruby", "ruby"}, "lua": {"Lua", "lua"},
 	"php": {"PHP", "php"}, "pl": {"Perl", "perl"}, "ex": {"Elixir", "elixir"}, "exs": {"Elixir", "elixir"},
 	"hs": {"Haskell", "haskell"}, "ml": {"OCaml", "ocaml"}, "dart": {"Dart", "dart"}, "gd": {"GDScript", "gdscript"},

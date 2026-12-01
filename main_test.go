@@ -573,3 +573,30 @@ func TestBadPattern(t *testing.T) {
 		t.Errorf("exit %d: %s", code, errs)
 	}
 }
+
+func TestRigSupport(t *testing.T) {
+	isolate(t)
+	dir := demo(t)
+	write(t, dir, "math.rig", strings.Join([]string{
+		`const K: i64 = 4:i64`,
+		``,
+		`fn clamped(%x: i64) -> i64`,
+		`  effects [pure]`,
+		`{`,
+		`entry:`,
+		`  ret %x`,
+		`}`,
+	}, "\n")+"\n")
+	gitT(t, dir, "add", "math.rig")
+	gitT(t, dir, "commit", "-q", "-m", "add math.rig")
+	outDir := t.TempDir()
+	_, errs, code := pack(t, "-o", outDir, dir)
+	if code != 0 {
+		t.Fatalf("exit %d: %s", code, errs)
+	}
+	data, err := os.ReadFile(filepath.Join(outDir, "demo.md"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	wants(t, string(data), "Rig 1", "math.rig", "clamped", "```rig")
+}
