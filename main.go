@@ -22,7 +22,7 @@ import (
 	"golang.org/x/term"
 )
 
-const version = "0.1.1"
+const version = "0.1.2"
 
 const (
 	// defaultMaxChars keeps one part inside a Google Doc, which holds about
